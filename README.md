@@ -48,7 +48,7 @@ aren't listed explicitly.
 | [Expanded Delight](https://modrinth.com/mod/expanded-delight) | `0.1.4-neoforge` |
 | [My Nether's Delight](https://modrinth.com/mod/my-nethers-delight) | `1.10.4.1` |
 | [Rustic Delight](https://modrinth.com/mod/rustic-delight) | `1.7.1` |
-| [Fruits Delight](https://modrinth.com/mod/fruits-delight) | `1.2.14` |
+| [Fruits Delight](https://modrinth.com/mod/fruits-delight) | `1.2.14+2` |
 | [ExtraDelight](https://modrinth.com/mod/extradelight) | `2.7.2` |
 | [More Delight (for Farmer's Delight)](https://modrinth.com/mod/more-delight) | `26.05.20a-1.21-neoforge` |
 | [The Lost Castle](https://modrinth.com/mod/the-lost-castle) | `2.1.0` |
@@ -59,14 +59,14 @@ aren't listed explicitly.
 | Mod | Version |
 |---|---|
 | [Hybrid Aquatic](https://modrinth.com/mod/hybrid-aquatic) | `mc1.21.1-1.7.4-neoforge` |
-| [Ecologics](https://modrinth.com/mod/ecologics) | `2.3.11-NeoForge` |
+| [Ecologics](https://modrinth.com/mod/ecologics) | `2.3.12-NeoForge` |
 
 ### Performance
 
 | Mod | Version |
 |---|---|
 | [Embeddium](https://modrinth.com/mod/embeddium) | `1.0.15+mc1.21.1` |
-| [ModernFix](https://modrinth.com/mod/modernfix) | `5.27.27+mc1.21.1` |
+| [ModernFix](https://modrinth.com/mod/modernfix) | `5.28.0+mc1.21.1` |
 | [FerriteCore](https://modrinth.com/mod/ferrite-core) | `7.0.3-neoforge` |
 | [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) | `1.6.15+1.21.1-neoforge` |
 | [Entity Culling](https://modrinth.com/mod/entityculling) | `1.12.2` |
@@ -79,7 +79,7 @@ aren't listed explicitly.
 | Mod | Version |
 |---|---|
 | [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) | `1.21.1-3.26.23.2263` |
-| [Sophisticated Storage](https://modrinth.com/mod/sophisticated-storage) | `1.21.1-1.6.20.2239` |
+| [Sophisticated Storage](https://modrinth.com/mod/sophisticated-storage) | `1.21.1-1.6.24.2256` |
 | [Inventory Profiles Next](https://modrinth.com/mod/inventory-profiles-next) | `neoforge-1.21.1-2.2.5` |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | `1.21-2.26.1-neoforge` |
 | [VeinMiner](https://modrinth.com/mod/veinminer) | `2.14.0` |
@@ -94,7 +94,7 @@ aren't listed explicitly.
 | [Waystones](https://modrinth.com/mod/waystones) | `21.1.47+neoforge-1.21.1` |
 | [Paragliders](https://modrinth.com/mod/paragliders) | `21.1.5` |
 | [Elytra Slot](https://modrinth.com/mod/elytra-slot) | `9.0.2+1.21.1` |
-| [Elytra Trims](https://modrinth.com/mod/elytra-trims) | `3.10.0` |
+| [Elytra Trims](https://modrinth.com/mod/elytra-trims) | `3.10.1` |
 | [Elytra Trims Extensions](https://modrinth.com/mod/elytra-trims-extensions) | `2.2.2` |
 | [Boat Item View](https://modrinth.com/mod/boat-item-view) | `1.21-1.21.1-0.0.6-neoforge` |
 | [Just Zoom](https://modrinth.com/mod/just-zoom) | `3.1.0-1.21.1-neoforge` |
@@ -104,8 +104,8 @@ aren't listed explicitly.
 | Mod | Version |
 |---|---|
 | [3D Skin Layers](https://modrinth.com/mod/3dskinlayers) | `1.11.4` |
-| [[ETF] Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures) | `7.2.7-neoforge-1.21` |
-| [[EMF] Entity Model Features](https://modrinth.com/mod/entity-model-features) | `3.3.12-neoforge-1.21` |
+| [[ETF] Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures) | `7.2.8-neoforge-1.21` |
+| [[EMF] Entity Model Features](https://modrinth.com/mod/entity-model-features) | `3.3.15-neoforge-1.21` |
 | [Not Enough Animations](https://modrinth.com/mod/not-enough-animations) | `1.12.7` |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | `0.15.7` |
 | [Handcrafted](https://modrinth.com/mod/handcrafted) | `4.0.3` |
@@ -125,8 +125,8 @@ aren't listed explicitly.
 
 | Mod | Version |
 |---|---|
-| [Just Enough Items (JEI)](https://modrinth.com/mod/jei) | `19.76.1.481` |
-| [Open Parties and Claims](https://modrinth.com/mod/open-parties-and-claims) | `neoforge-1.21.1-0.33.0` |
+| [Just Enough Items (JEI)](https://modrinth.com/mod/jei) | `19.76.1.484` |
+| [Open Parties and Claims](https://modrinth.com/mod/open-parties-and-claims) | `neoforge-1.21.1-0.34.1` |
 | [Comforts](https://modrinth.com/mod/comforts) | `9.0.5+1.21.1` |
 | [AppleSkin](https://modrinth.com/mod/appleskin) | `3.0.9+mc1.21` |
 
@@ -139,10 +139,10 @@ aren't listed explicitly.
 | [Cloth Config API](https://modrinth.com/mod/cloth-config) | `15.0.140+neoforge` |
 | [Sinytra Connector](https://modrinth.com/mod/connector) | `2.0.0-beta.17+1.21.1` |
 | [Cristel Lib](https://modrinth.com/mod/cristel-lib) | `neoforge-1.21.1-3.1.7` |
-| [Curios API](https://modrinth.com/mod/curios) | `9.6.0+1.21.1` |
+| [Curios API](https://modrinth.com/mod/curios) | `9.6.1+1.21.1` |
 | [Delight Lib](https://modrinth.com/mod/delight-lib) | `26.05.18-1.21-neoforge` |
 | [Forgified Fabric API](https://modrinth.com/mod/forgified-fabric-api) | `0.116.15+2.3.6+1.21.1` |
-| [Geckolib](https://modrinth.com/mod/geckolib) | `4.9.4` |
+| [Geckolib](https://modrinth.com/mod/geckolib) | `4.9.5` |
 | [GlitchCore](https://modrinth.com/mod/glitchcore) | `2.1.0.2` |
 | [Konkrete](https://modrinth.com/mod/konkrete) | `1.9.9-1.21-neoforge` |
 | [Kotlin for Forge](https://modrinth.com/mod/kotlin-for-forge) | `5.13.0` |
@@ -150,9 +150,9 @@ aren't listed explicitly.
 | [libIPN](https://modrinth.com/mod/libipn) | `neoforge-1.21.1-6.6.3` |
 | [Lithostitched](https://modrinth.com/mod/lithostitched) | `1.8.1-neoforge-21.1` |
 | [MidnightLib](https://modrinth.com/mod/midnightlib) | `1.10.0+1.21.1-neoforge` |
-| [Moonlight Lib](https://modrinth.com/mod/moonlight) | `1.21.1-3.8.3` |
+| [Moonlight Lib](https://modrinth.com/mod/moonlight) | `1.21.1-3.8.5` |
 | [Resourceful Lib](https://modrinth.com/mod/resourceful-lib) | `3.0.12` |
-| [Sophisticated Core](https://modrinth.com/mod/sophisticated-core) | `1.21.1-1.5.42.2496` |
+| [Sophisticated Core](https://modrinth.com/mod/sophisticated-core) | `1.21.1-1.5.44.2506` |
 | [TerraBlender](https://modrinth.com/mod/terrablender) | `4.1.0.8` |
 
 ### Other
@@ -160,7 +160,7 @@ aren't listed explicitly.
 | Mod | Version |
 |---|---|
 | [Caelus API](https://modrinth.com/mod/caelus) | `7.0.1+1.21.1` |
-| [Hybrid API [HAPI]](https://modrinth.com/mod/hybrid-api) | `mc1.21.1-1.1.3-neoforge` |
+| [Hybrid API [HAPI]](https://modrinth.com/mod/hybrid-api) | `mc1.21.1-1.2.0-neoforge` |
 | [MezzConfig](https://modrinth.com/mod/mezzconfig) | `0.7.1` |
 <!-- MODLIST:END -->
 
