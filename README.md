@@ -58,7 +58,7 @@ aren't listed explicitly.
 
 | Mod | Version |
 |---|---|
-| [Hybrid Aquatic](https://modrinth.com/mod/hybrid-aquatic) | `mc1.21.1-1.7.4-neoforge` |
+| [Hybrid Aquatic](https://modrinth.com/mod/hybrid-aquatic) | `mc1.21.1-1.7.5-neoforge` |
 | [Ecologics](https://modrinth.com/mod/ecologics) | `2.3.12-NeoForge` |
 
 ### Performance
@@ -72,17 +72,17 @@ aren't listed explicitly.
 | [Entity Culling](https://modrinth.com/mod/entityculling) | `1.12.2` |
 | [Cull Leaves](https://modrinth.com/mod/cull-leaves) | `4.1.1+1.21.1-neoforge` |
 | [Dynamic FPS](https://modrinth.com/mod/dynamic-fps) | `3.11.4` |
-| [Distant Horizons](https://modrinth.com/mod/distanthorizons) | `3.3.3-1.21.1` |
+| [Distant Horizons](https://modrinth.com/mod/distanthorizons) | `3.4.0-1.21.1` |
 
 ### Storage & Inventory
 
 | Mod | Version |
 |---|---|
-| [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) | `1.21.1-3.26.23.2263` |
-| [Sophisticated Storage](https://modrinth.com/mod/sophisticated-storage) | `1.21.1-1.6.24.2256` |
+| [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) | `1.21.1-3.26.25.2272` |
+| [Sophisticated Storage](https://modrinth.com/mod/sophisticated-storage) | `1.21.1-1.6.27.2261` |
 | [Inventory Profiles Next](https://modrinth.com/mod/inventory-profiles-next) | `neoforge-1.21.1-2.2.5` |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | `1.21-2.26.1-neoforge` |
-| [VeinMiner](https://modrinth.com/mod/veinminer) | `2.14.0` |
+| [VeinMiner](https://modrinth.com/mod/veinminer) | `2.14.1` |
 
 ### Navigation & Travel
 
@@ -91,7 +91,7 @@ aren't listed explicitly.
 | [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) | `neoforge-1.21.1-26.6.0` |
 | [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) | `neoforge-1.21.1-1.47.0` |
 | [Xaero's Minimap & World Map - Waystones Compatibility](https://modrinth.com/mod/xaeros-minimap-world-map-waystones-compatibility-forge) | `2.1.0` |
-| [Waystones](https://modrinth.com/mod/waystones) | `21.1.47+neoforge-1.21.1` |
+| [Waystones](https://modrinth.com/mod/waystones) | `21.1.48+neoforge-1.21.1` |
 | [Paragliders](https://modrinth.com/mod/paragliders) | `21.1.5` |
 | [Elytra Slot](https://modrinth.com/mod/elytra-slot) | `9.0.2+1.21.1` |
 | [Elytra Trims](https://modrinth.com/mod/elytra-trims) | `3.10.1` |
@@ -134,7 +134,7 @@ aren't listed explicitly.
 
 | Mod | Version |
 |---|---|
-| [Balm](https://modrinth.com/mod/balm) | `21.0.67+neoforge-1.21.1` |
+| [Balm](https://modrinth.com/mod/balm) | `21.0.68+neoforge-1.21.1` |
 | [Athena](https://modrinth.com/mod/athena-ctm) | `4.0.6` |
 | [Cloth Config API](https://modrinth.com/mod/cloth-config) | `15.0.140+neoforge` |
 | [Sinytra Connector](https://modrinth.com/mod/connector) | `2.0.0-beta.17+1.21.1` |
@@ -142,17 +142,17 @@ aren't listed explicitly.
 | [Curios API](https://modrinth.com/mod/curios) | `9.6.1+1.21.1` |
 | [Delight Lib](https://modrinth.com/mod/delight-lib) | `26.05.18-1.21-neoforge` |
 | [Forgified Fabric API](https://modrinth.com/mod/forgified-fabric-api) | `0.116.15+2.3.6+1.21.1` |
-| [Geckolib](https://modrinth.com/mod/geckolib) | `4.9.5` |
+| [Geckolib](https://modrinth.com/mod/geckolib) | `4.9.6` |
 | [GlitchCore](https://modrinth.com/mod/glitchcore) | `2.1.0.2` |
 | [Konkrete](https://modrinth.com/mod/konkrete) | `1.9.9-1.21-neoforge` |
 | [Kotlin for Forge](https://modrinth.com/mod/kotlin-for-forge) | `5.13.0` |
-| [KotlinLangForge](https://modrinth.com/mod/kotlin-lang-forge) | `2.20.1-k2.4.21-3.0+neoforge` |
+| [KotlinLangForge](https://modrinth.com/mod/kotlin-lang-forge) | `2.20.1-k2.5.0-3.0+neoforge` |
 | [libIPN](https://modrinth.com/mod/libipn) | `neoforge-1.21.1-6.6.3` |
 | [Lithostitched](https://modrinth.com/mod/lithostitched) | `1.8.1-neoforge-21.1` |
 | [MidnightLib](https://modrinth.com/mod/midnightlib) | `1.10.0+1.21.1-neoforge` |
-| [Moonlight Lib](https://modrinth.com/mod/moonlight) | `1.21.1-3.8.5` |
+| [Moonlight Lib](https://modrinth.com/mod/moonlight) | `1.21.1-3.9.3` |
 | [Resourceful Lib](https://modrinth.com/mod/resourceful-lib) | `3.0.12` |
-| [Sophisticated Core](https://modrinth.com/mod/sophisticated-core) | `1.21.1-1.5.44.2506` |
+| [Sophisticated Core](https://modrinth.com/mod/sophisticated-core) | `1.21.1-1.5.46.2518` |
 | [TerraBlender](https://modrinth.com/mod/terrablender) | `4.1.0.8` |
 
 ### Other
@@ -160,7 +160,7 @@ aren't listed explicitly.
 | Mod | Version |
 |---|---|
 | [Caelus API](https://modrinth.com/mod/caelus) | `7.0.1+1.21.1` |
-| [Hybrid API [HAPI]](https://modrinth.com/mod/hybrid-api) | `mc1.21.1-1.2.0-neoforge` |
+| [Hybrid API [HAPI]](https://modrinth.com/mod/hybrid-api) | `mc1.21.1-1.2.1-neoforge` |
 | [MezzConfig](https://modrinth.com/mod/mezzconfig) | `0.7.1` |
 <!-- MODLIST:END -->
 
