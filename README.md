@@ -18,7 +18,7 @@ aren't listed explicitly.
 
 | Mod | Version |
 |---|---|
-| [Biomes O' Plenty](https://modrinth.com/mod/biomes-o-plenty) | `21.1.0.14` |
+| [Biomes O' Plenty](https://modrinth.com/mod/biomes-o-plenty) | `21.1.0.15` |
 | [Terralith](https://modrinth.com/mod/terralith) | `2.6.2` |
 | [Repurposed Structures - Neoforge/Forge](https://modrinth.com/mod/repurposed-structures-forge) | `7.5.22+1.21.1-neoforge` |
 | [YUNG's API](https://modrinth.com/mod/yungs-api) | `1.21.1-NeoForge-5.1.9` |
@@ -66,20 +66,20 @@ aren't listed explicitly.
 | Mod | Version |
 |---|---|
 | [Embeddium](https://modrinth.com/mod/embeddium) | `1.0.15+mc1.21.1` |
-| [ModernFix](https://modrinth.com/mod/modernfix) | `5.28.0+mc1.21.1` |
+| [ModernFix](https://modrinth.com/mod/modernfix) | `5.29.2+mc1.21.1` |
 | [FerriteCore](https://modrinth.com/mod/ferrite-core) | `7.0.3-neoforge` |
-| [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) | `1.6.15+1.21.1-neoforge` |
+| [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) | `1.6.16+1.21.1-neoforge` |
 | [Entity Culling](https://modrinth.com/mod/entityculling) | `1.12.3` |
 | [Cull Leaves](https://modrinth.com/mod/cull-leaves) | `4.1.1+1.21.1-neoforge` |
 | [Dynamic FPS](https://modrinth.com/mod/dynamic-fps) | `3.11.4` |
-| [Distant Horizons](https://modrinth.com/mod/distanthorizons) | `3.4.1-1.21.1` |
+| [Distant Horizons](https://modrinth.com/mod/distanthorizons) | `3.5.0-1.21.1` |
 
 ### Storage & Inventory
 
 | Mod | Version |
 |---|---|
-| [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) | `1.21.1-3.26.27.2292` |
-| [Sophisticated Storage](https://modrinth.com/mod/sophisticated-storage) | `1.21.1-1.6.31.2284` |
+| [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) | `1.21.1-3.26.28.2310` |
+| [Sophisticated Storage](https://modrinth.com/mod/sophisticated-storage) | `1.21.1-1.6.32.2295` |
 | [Inventory Profiles Next](https://modrinth.com/mod/inventory-profiles-next) | `neoforge-1.21.1-2.2.5` |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | `1.21-2.26.1-neoforge` |
 | [VeinMiner](https://modrinth.com/mod/veinminer) | `2.14.1` |
@@ -107,7 +107,7 @@ aren't listed explicitly.
 | [[ETF] Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures) | `7.2.11-neoforge-1.21` |
 | [[EMF] Entity Model Features](https://modrinth.com/mod/entity-model-features) | `3.3.17-neoforge-1.21` |
 | [Not Enough Animations](https://modrinth.com/mod/not-enough-animations) | `1.12.8` |
-| [Chat Heads](https://modrinth.com/mod/chat-heads) | `0.15.7` |
+| [Chat Heads](https://modrinth.com/mod/chat-heads) | `0.15.9` |
 | [Handcrafted](https://modrinth.com/mod/handcrafted) | `4.0.3` |
 | [MmmMmmMmmMmm](https://modrinth.com/mod/mmmmmmmmmmmm) | `1.21-2.1.2` |
 | [Continuity](https://modrinth.com/mod/continuity) | `3.0.0+1.21.neoforge` |
@@ -145,14 +145,14 @@ aren't listed explicitly.
 | [Geckolib](https://modrinth.com/mod/geckolib) | `4.9.6` |
 | [GlitchCore](https://modrinth.com/mod/glitchcore) | `2.1.0.2` |
 | [Konkrete](https://modrinth.com/mod/konkrete) | `1.9.9-1.21-neoforge` |
-| [Kotlin for Forge](https://modrinth.com/mod/kotlin-for-forge) | `5.13.0` |
-| [KotlinLangForge](https://modrinth.com/mod/kotlin-lang-forge) | `2.21.0-k2.5.0-3.0+neoforge` |
+| [Kotlin for Forge](https://modrinth.com/mod/kotlin-for-forge) | `5.14.0` |
+| [KotlinLangForge](https://modrinth.com/mod/kotlin-lang-forge) | `2.22.0-k2.5.0-3.0+neoforge` |
 | [libIPN](https://modrinth.com/mod/libipn) | `neoforge-1.21.1-6.6.3` |
 | [Lithostitched](https://modrinth.com/mod/lithostitched) | `1.8.1-neoforge-21.1` |
 | [MidnightLib](https://modrinth.com/mod/midnightlib) | `1.10.1+1.21.1-neoforge` |
-| [Moonlight Lib](https://modrinth.com/mod/moonlight) | `1.21.1-3.9.6` |
+| [Moonlight Lib](https://modrinth.com/mod/moonlight) | `1.21.1-3.9.9` |
 | [Resourceful Lib](https://modrinth.com/mod/resourceful-lib) | `3.0.12` |
-| [Sophisticated Core](https://modrinth.com/mod/sophisticated-core) | `1.21.1-1.5.52.2544` |
+| [Sophisticated Core](https://modrinth.com/mod/sophisticated-core) | `1.21.1-1.5.55.2561` |
 | [TerraBlender](https://modrinth.com/mod/terrablender) | `4.1.0.8` |
 
 ### Other
